@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "andrade-ghost-flight",
+  "version": "1.0.0",
+  "name": "Opsexy Ghost Flight",
+  "description": "Trident Fly e Elytra Bounce para Meteor 1.21.11.",
+  "authors": ["Andrade"],
+  "environment": "client",
+  "entrypoints": {"meteor": ["br.andrade.flight.GhostAddon"]},
+  "mixins": ["andrade-flight.mixins.json"],
+  "custom": {"meteor-client:color": "86,180,246"},
+  "depends": {"fabricloader": ">=0.18.2", "minecraft": "1.21.11", "java": ">=21", "meteor-client": "*"},
+  "suggests": {"viafabricplus":"*"}
+}
