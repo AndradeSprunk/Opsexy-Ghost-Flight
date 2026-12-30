@@ -2,6 +2,13 @@
 
 [Baixar o addon para o Meteor 1.21.11](Opsexy-Ghost-Flight-1.21.11.jar?raw=1)
 
+> [!IMPORTANT]
+> Antes de ativar o **Trident Fly** ou o **Elytra Bounce Ghost**, equipe a elytra e coloque estes três itens na barra rápida.
+>
+> - **Tridente com Riptide III (Correnteza III)**
+> - **Escudo**
+> - **Balde de água**
+
 ## Instalação
 
 1. Feche a instância de Minecraft. No PrismLauncher, abra a pasta de mods da instância br.
@@ -9,9 +16,9 @@
 3. Abra o jogo em 1.21.11 e selecione 1.20.4 no ViaFabricPlus antes de entrar. O motor original exige um protocolo até 1.20.6. O modo nativo de 1.21.11 e o mundo integrado nessa versão não atendem a esse requisito.
 4. Abra o menu do Meteor na aba Opsexy. Desligue outros módulos de voo que possam interferir.
 
-## Equipamento
+## Ghost Block e Any Height
 
-Equipe a elytra com durabilidade. Na barra rápida, coloque um tridente com Correnteza (Riptide), um balde de água, um bloco inteiro como pedra e um dos seguintes itens utilizáveis: maçã dourada, escudo ou luneta. Fora da chuva, mantenha Ghost Block ligado. Sem bloco inteiro, o impulso pode funcionar perto do chão.
+Fora da chuva, mantenha **Ghost Block** ligado. Para usar **Any Height** longe do chão, leve também um bloco inteiro, como pedra, na barra rápida.
 
 ## Módulos
 
